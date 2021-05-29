@@ -32,19 +32,42 @@ Biotechnologists need to prepare media on Petri plates for culturing of microorg
 |2.|Machine should be portable|
 |3.|Machine should be effective|
 |4.|Machine should be User-friendly|
+|5.|Machine should load with ensured safety|
 
 ### Problem definition version 1.1:
-Design a semi-automatic petri dish loading and filling machine that is user-friendly. It should be portable and effective.
+Design a semi-automatic petri dish loading and filling machine that is user-friendly and works with ensured safety. It should be easily portable and effective.
 
 ## 1.4 Identification of the constraints
 |Sl.no|Constraints|
 |-----|-----------|
 |1.|The machine should be built within 20 square feet Of area|
-|2.|The budget is within 8000 Rs|
+|2.|The budget is within Rs.8000|
 |3.|It should work continuously for at least 2 hours|
 |4.|Stacking carousels should hold at least 100 petri plates|
 |5.|The size of the plate is 100mm X 15mm|
 |6.|The capacity of the plate is 115mL|
+|7.|The machine should load at least 5 plates per minute|
+
+### Problem definition version 1.2:
+Design a semi-automatic petri dish loading and filling machine that is user-friendly. It should be easily portable and effective. The machine should be built within 20sqft of area within the budget of Rs.8000. It should work continuously for at least 2 hours. Stacking carousels should hold at least 100 petri plates of size 100mm X 15mm and capacity of 115mL. 
+
+## 1.5 Identification of the functions
+|Sl.no|Functions|
+|-----|---------|
+|1.|Load the petri plates with ensured safety|
+|2.|Detect the level of linear Agar kept for filling|
+|3.|Indicate if the linear Agar kept for filling is over|
+|4.|Indicate if the plates are broken|
+|5.|Indicate on the completion of the process|
+
+
+
+
+
+
+
+
+
 
 
 
