@@ -1,5 +1,6 @@
 # Need statement: 
 Biotechnologists need to prepare media on Petri plates for culturing of microorganisms or animal cell lines. On average, for the fermentation process, a person needs to prepare 100 plates per day. Automatic Petri plate filling machine loads sterilized media into it. The machine has to move Petri plates to and from the loading site continuously.
+## 1.1 Questions and answers
 |Sl.no|Questions|Answer|Objective/Constraint/Function|
 |-----|---------|------|-----------------------------|
 |1.|What should be the mode of working of the machine?|Semi-automatic|Objective|
@@ -14,3 +15,13 @@ Biotechnologists need to prepare media on Petri plates for culturing of microorg
 |10.|How many plates should the machine load per minute?|At least 5|Constraint|
 |11.|Should the machine give us indication if the linear Agar kept for filling|Yes|Function|
 |12.|Should the machine give us indication if the petri dish is broken?|Yes|Function|
+
+## 1.2 Observations from a survey
+|Sl.no|Observations|Requirements|
+|-----|------------|------------|
+|1.|Weight of the machine|The machine should be easily portable|
+|2.|Number of operations|The machine should work fine for at least 10 attempts|
+|3.|Cost|Machine should be built with minimum budget|
+|4.|Number of petri plates to be loaded per minute|At least 5|
+|5.|Materials to be used|Materials used to build, should be non toxic and light weighted|
+
