@@ -15,3 +15,4 @@
 |9.||Load the petri plates on the carousel on other side|
 |10.||Indication of the process completion|
 |11.||Stop for safety|
+
