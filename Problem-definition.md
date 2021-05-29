@@ -25,3 +25,12 @@ Biotechnologists need to prepare media on Petri plates for culturing of microorg
 |4.|Number of petri plates to be loaded per minute|At least 5|
 |5.|Materials to be used|Materials used to build, should be non toxic and light weighted|
 
+1.3 Identification of the objectives
+|Sl.no|Objectives|
+|-----|----------|
+|1.|Machine should be Semi-automatic|
+|2.|Machine should be portable|
+|3.|Machine should be effective|
+|4.|Machine should be User-friendly|
+
+
