@@ -22,7 +22,7 @@ Biotechnologists need to prepare media on Petri plates for culturing of microorg
 |1.|Weight of the machine|The machine should be easily portable|
 |2.|Number of operations|The machine should work fine for at least 10 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|Number of petri plates to be loaded per minute|At least 5|
+|4.|Number of petri plates to be loaded per minute|At least 5 plates|
 |5.|Materials to be used|Materials used to build, should be non toxic and light weighted|
 
 1.3 Identification of the objectives
@@ -32,5 +32,11 @@ Biotechnologists need to prepare media on Petri plates for culturing of microorg
 |2.|Machine should be portable|
 |3.|Machine should be effective|
 |4.|Machine should be User-friendly|
+
+## Problem definition version 1.1:
+Design a semi-automatic petri dish loading and filling machine that is user-friendly. It should be portable and effective.
+
+
+
 
 
