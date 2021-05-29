@@ -40,7 +40,7 @@ Design a semi-automatic petri dish loading and filling machine that is user-frie
 ## 1.4 Identification of the constraints
 |Sl.no|Constraints|
 |-----|-----------|
-|1.|The machine should be built within 20 square feet Of area|
+|1.|The machine should be built within 20 square feet of area|
 |2.|The budget is within Rs.8000|
 |3.|It should work continuously for at least 2 hours|
 |4.|Stacking carousels should hold at least 100 petri plates|
