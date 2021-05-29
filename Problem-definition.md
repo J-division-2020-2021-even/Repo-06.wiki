@@ -61,7 +61,7 @@ Design a semi-automatic petri dish loading and filling machine that is user-frie
 |5.|Indicate on the completion of the process|
 
 ### Problem definition version 1.3:
-Design a semi-automatic petri dish loading and filling machine that is user-friendly. It should be portable and effective. The machine should be built within 20sqft of area within the budget of Rs.8000. It should work continuously for at least 2 hours. Stacking carousels should hold at least 100 petri plates of size 100mm X 15mm and capacity of 115mL. Once the linear agar kept for filling is over and also when the plates are broken, the machine should give an indication to the user.
+Design a semi-automatic petri dish loading and filling machine that is user-friendly. It should be portable and effective. The machine should be built within 20sqft of area within the budget of Rs.8000. It should work continuously for at least 2 hours and load at least 5 petri plates per minute. Stacking carousels should hold at least 100 petri plates of size 100mm X 15mm and capacity of 115mL. Once the linear agar kept for filling is over and also when the plates are broken, the machine should give an indication to the user.
 
 
 
