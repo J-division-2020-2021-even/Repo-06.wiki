@@ -1,0 +1,14 @@
+|Sl.no|Questions|Answer|Objective/Constraint/Function|
+|-----|---------|------|-----------------------------|
+|1.|What should be the mode of working of the machine?|Semi-automatic|Objective|
+|2.|Should it be portable?|Yes|Objective|
+|3.|What should be the space within which the machine is to be built?|Within 20sq fts. However, some variations in the area can be made.|Constraint|
+|4.|What is your budget for the machine?|Not more than Rs 4,000|Constraint|
+|5.|For how much time should the machine work continuously?|For at least 2 hours|Constraint|
+|6.|What media do you use for filling the petri dishes?|Linear Agar|Objective|
+|7.|How many petri plates should the stacking carousels hold?|100|Constraint|
+|8.|What is the size of the petri plate that you use?|100mm X 15mm|Constraint|
+|9.|What is the petri dish capacity?|115mL|Constraint|
+|10.|How many plates should the machine load per minute?|At least 5|Constraint|
+|11.|Should the machine give us indication if the linear Agar kept for filling|Yes|Function|
+|12.|Should the machine give us indication if the petri dish is broken?|Yes|Function|
