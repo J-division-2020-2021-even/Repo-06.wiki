@@ -59,6 +59,7 @@ Design a semi-automatic petri dish loading and filling machine that is user-frie
 |3.|Indicate if the linear Agar kept for filling is over|
 |4.|Indicate if the plates are broken|
 |5.|Indicate on the completion of the process|
+|6.||
 
 
 
