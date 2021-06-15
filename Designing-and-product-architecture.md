@@ -37,6 +37,11 @@
 ### 2.5.4 Concept design 4
 ![Concept design 4](https://xp.io/storage/14tEId6s.jpg) 
 
+## 2.6 PUGH chart
+|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|--------|--------|--------|--------|
+|Safety||||||
+
 
 
 
