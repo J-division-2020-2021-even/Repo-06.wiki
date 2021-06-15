@@ -18,7 +18,7 @@
 |11.||Stop for safety|
 
 ## 2.2 Function tree
-![Function tree](https://xp.io/storage/14dAfnHo.png)
+![Function tree](https://xp.io/storage/14dTa1Lp.png)
 ## 2.3 Identified sub systems
 1.Handling unit
 2.Interaction unit
