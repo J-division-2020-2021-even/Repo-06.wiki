@@ -26,12 +26,12 @@
 |Move the petri plates to the other side through roller after sterilization||Indication of the process completion|
 |Load the petri plates on the carousel on other side||Stop for safety|
 
-##2.3 Identified sub systems
+## 2.3 Identified sub systems
 1.Handling unit
 2.Interaction unit
 3.Indication unit
 
-##2.4 Morphological Chart
+## 2.4 Morphological Chart
 ![Morphological chart](https://xp.io/storage/13OQMF6h.jpg)
 
 
