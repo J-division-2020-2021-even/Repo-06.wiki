@@ -18,14 +18,7 @@
 |11.||Stop for safety|
 
 ## 2.2 Function tree
-|Handling|Interaction|Indication|
-|--------|-----------|----------|
-|Hold the plates|Sense the plates|Sense the plates|On/off indication|
-|Move the petri plates to filling sections through a roller|Sterilization of the plates|Indication if the petri plate is broken|
-|Stop the roller once the petri plates reach the sterilizing section|Check the petri plates if broken|Indication of sterilization process initiation|
-|Move the petri plates to the other side through roller after sterilization||Indication of the process completion|
-|Load the petri plates on the carousel on other side||Stop for safety|
-
+![Function tree](https://xp.io/storage/14dAfnHo.png)
 ## 2.3 Identified sub systems
 1.Handling unit
 2.Interaction unit
@@ -33,6 +26,7 @@
 
 ## 2.4 Morphological Chart
 ![Morphological chart](https://xp.io/storage/13OQMF6h.jpg)
+
 
 
 
