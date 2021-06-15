@@ -50,7 +50,7 @@
 |Cost|9|+|--|Datum|-|
 |Score(+)||37|26|0|11|
 |Score(-)||-6|-47|0|-48|
-|Total score||31|-21|0|-37|
+|Total score|47|31|-21|0|-37|
 
 ### Justification
 By comparing with the datum(reference design 3), weightages are justified. 
