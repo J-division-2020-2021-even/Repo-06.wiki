@@ -52,6 +52,9 @@
 |Score(-)||-6|-47|0|-48|
 |Total score||31|-21|0|-37|
 
+### Justification
+By comparing with the datum(reference design 3), weightages are justified. 
+
 
 
 
