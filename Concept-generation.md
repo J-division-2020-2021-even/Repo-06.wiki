@@ -14,4 +14,37 @@
 |Total score|47|31|-21|0|-37|
 
 ### Justification
+|Design|Objective|Weightage|Justification|
+|------|---------|---------|-------------|
+|1|Safety|4|There are no much electrical components used in this hence it is very safe in terms of electric accidents|
+||Extent of automation|6|It has very less degree of automation since it includes much manual work|
+||Portability|5|The complexities are less and some parts are de-organisable|
+||Ease of use|7|Handling process is simple|
+||Extent of complexity|4|Since it is less automatic, the design is not complex|
+||Space consumption|5|The design consumes little space|
+||Time consumption|7|Since the pouring equipments pours around 5 plates at once, it consumes less time|
+|2|Safety|4|There is no manual work to be done inbetween the process, it is completely safe and friendly|
+||Extent of automation|6|it includes no manual work|
+||Portability|5|it takes very less space and weighs less, it is easily portable|
+||Ease of use|7|Handling process is simple|
+||Extent of complexity|4|The design is complex as it includes the handling of robotic arm|
+||Space consumption|5|The design consumes very little space|
+||Time consumption|7|Since the pouring equipments pours only one at a time, it consumes more time|
+|3|Safety|4|-|
+||Extent of automation|6|-|
+||Portability|5|-|
+||Ease of use|7|-|
+||Extent of complexity|4|-|
+||Space consumption|5|-|
+||Time consumption|7|-|
+|4|Safety|4||
+||Extent of automation|6|-|
+||Portability|5|-|
+||Ease of use|7|-|
+||Extent of complexity|4|-|
+||Space consumption|5|-|
+||Time consumption|7|-|
+
+
+
 By comparing with the datum(reference design 3), weightages are justified. 
