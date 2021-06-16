@@ -37,13 +37,13 @@
 ||Extent of complexity|4|-|
 ||Space consumption|5|-|
 ||Time consumption|7|-|
-|4|Safety|4||
-||Extent of automation|6|-|
-||Portability|5|-|
-||Ease of use|7|-|
-||Extent of complexity|4|-|
-||Space consumption|5|-|
-||Time consumption|7|-|
+|4|Safety|4|There are no much electrical components used in this hence it is very safe in terms of electric accidents|
+||Extent of automation|6|It includes more manual work, automation is less|
+||Portability|5|It is not easily portable since it includes conveyor belt in it|
+||Ease of use|7|The machine doesnot include much complexities, it is easy to use|
+||Extent of complexity|4|Presence of manual work makes design less complex|
+||Space consumption|5|The conveyor belt makes it to consume more space|
+||Time consumption|7|It consumes less time than design 2 as there are more pouring equipments in it|
 
 
 
